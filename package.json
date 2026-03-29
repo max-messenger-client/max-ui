@@ -47,7 +47,7 @@
     "eslint-plugin-promise": "^6.6.0",
     "eslint-plugin-react": "^7.36.1",
     "eslint-plugin-simple-import-sort": "^12.1.1",
-    "eslint-plugin-storybook": "^9.1.10",
+    "eslint-plugin-storybook": "^10.3.3",
     "husky": "^9.1.6",
     "plop": "^4.0.1",
     "rollup": "^4.24.0",
